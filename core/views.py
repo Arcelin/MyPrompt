@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 from django.shortcuts import get_object_or_404
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
@@ -67,7 +67,7 @@ def submit_answers_api(request):
         "status": "success",
         "answer_id": answer.id
     })
-=======
+
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 from .models import Requirement, Question, User, Category
@@ -138,7 +138,7 @@ from rest_framework import status
 
 
 @api_view(['POST'])
->>>>>>> 3b6fd875cd38764f78bd24ad4b7d02db500069e0
+
 def generate_questions_api(request):
     serializer = GenerateQuestionsSerializer(data=request.data)
 
@@ -149,13 +149,13 @@ def generate_questions_api(request):
     user_id = serializer.validated_data['user_id']
     category_id = serializer.validated_data['category_id']
 
-<<<<<<< HEAD
+
     
 
     user = get_object_or_404(User, id=user_id)
-=======
+
     user = User.objects.get(id=user_id)
->>>>>>> 3b6fd875cd38764f78bd24ad4b7d02db500069e0
+
     category = Category.objects.get(id=category_id)
 
     requirement = Requirement.objects.create(
@@ -186,7 +186,7 @@ def generate_questions_api(request):
             "question": q.question_text,
             "order": q.question_order
         })
-<<<<<<< HEAD
+
         answers_json = {
     "authentication": "JWT",
     "database": "PostgreSQL",
@@ -209,8 +209,7 @@ User Roles: Admin and User
     answers_json,
     final_prompt
 )
-=======
->>>>>>> 3b6fd875cd38764f78bd24ad4b7d02db500069e0
+
 
     return Response({
         "status": "success",

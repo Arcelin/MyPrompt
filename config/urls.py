@@ -3,11 +3,8 @@ from django.contrib import admin
 from django.urls import path, include
 from django.contrib.auth import views as auth_views
 
-<<<<<<< HEAD
 from core import views
 
-=======
->>>>>>> 3b6fd875cd38764f78bd24ad4b7d02db500069e0
 def home(request):
     return HttpResponse("""
     <h2>Backend Links</h2>
@@ -42,10 +39,7 @@ urlpatterns = [
     path('reset/done/',
          auth_views.PasswordResetCompleteView.as_view(),
          name='password_reset_complete'),
-<<<<<<< HEAD
          path('submit-answers/', views.submit_answers_api),
          
-=======
->>>>>>> 3b6fd875cd38764f78bd24ad4b7d02db500069e0
 ]
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
