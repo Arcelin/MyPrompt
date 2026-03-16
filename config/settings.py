@@ -125,4 +125,8 @@ REST_FRAMEWORK = {
     ),
 }
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+<<<<<<< HEAD
+=======
+EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+>>>>>>> 3b6fd875cd38764f78bd24ad4b7d02db500069e0
 DEFAULT_FROM_EMAIL = 'admin@example.com'

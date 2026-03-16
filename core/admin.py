@@ -13,7 +13,11 @@ from .models import (
     PromptSession
 )
 
+<<<<<<< HEAD
 
+=======
+admin.site.register(User)
+>>>>>>> 3b6fd875cd38764f78bd24ad4b7d02db500069e0
 admin.site.register(Category)
 admin.site.register(Requirement)
 admin.site.register(Question)
